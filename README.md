@@ -248,5 +248,12 @@ Cada vez que quieras trabajar en el proyecto:
 
 ## Autores
 
-Proyecto académico FutbolAI.
+Proyecto colaborativo desarrollado en la asignatura **Programación en la Web**  
+Universidad Industrial de Santander (UIS).
+
+*Integrantes del equipo:*
+- Sofia Victoria Vega Suarez (@codebysofiav)
+- Ivan Augusto Camargo (@popcorner893)
+- Nicolás Linares Rojas
+- Andres David Garcia Hernandez
 
